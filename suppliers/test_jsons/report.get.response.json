@@ -1,0 +1,10 @@
+{"from":"2026-12-01","to":"2026-12-31","suppliers":[
+  {"supplierId":1,"supplierName":"Поставщик 1","products":[
+    {"supplierId":1,"supplierName":"Поставщик 1","productId":1,"productName":"Гренни смит","type":"APPLE","weightKg":500.000,"cost":40000.00},
+    {"supplierId":1,"supplierName":"Поставщик 1","productId":3,"productName":"Китайская","type":"PEAR","weightKg":200.000,"cost":30000.00}],
+    "totalWeightKg":700.000,"totalCost":70000.00},
+  {"supplierId":2,"supplierName":"Поставщик 2","products":[
+    {"supplierId":2,"supplierName":"Поставщик 2","productId":2,"productName":"Апорт","type":"APPLE","weightKg":100.000,"cost":10500.00},
+    {"supplierId":2,"supplierName":"Поставщик 2","productId":4,"productName":"Бергамот","type":"PEAR","weightKg":50.000,"cost":9000.00}],
+    "totalWeightKg":150.000,"totalCost":19500.00}],
+  "totalWeightKg":850.000,"totalCost":89500.00}
